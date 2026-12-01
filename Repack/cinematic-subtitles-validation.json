@@ -1,0 +1,11 @@
+{
+  "steam_build": "21259010",
+  "clip": "full_cinematic_08",
+  "clip_sha256": "59399e3769362cb09297ca9615502c14e020dc61808c36a2574836606cdd3bb2",
+  "game_files_verified": 39,
+  "changed_files": [
+    "ParadigmIsland_Data/Managed/Assembly-CSharp.dll"
+  ],
+  "installed_assembly_sha256": "bf31cb7f2a030a17d193e748e8b894894e1564e5288168c2e787c8d19855c6a3",
+  "original_assembly_sha256": "9c2749d6e460206bc19a4becfbd5a15c00763ff0c51f46215e0bd896da1d5690"
+}

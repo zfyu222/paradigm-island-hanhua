@@ -1,0 +1,2 @@
+*_text.csv -text whitespace=cr-at-eol,-blank-at-eol
+*_text_translated.csv -text whitespace=cr-at-eol,-blank-at-eol

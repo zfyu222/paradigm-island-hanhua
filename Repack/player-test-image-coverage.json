@@ -1,0 +1,168 @@
+{
+  "total": 79,
+  "included": 52,
+  "not_in_player_test": [
+    {
+      "image_id": "0ca4f72a5c4cfb74f83de44a28d52005e32fd9d834b7e429dfa26fa9693ef7ef",
+      "texture_name": "Houses134textures 1",
+      "number": 4,
+      "reason": "同一墙角的湾仔男孩和街道仍重叠"
+    },
+    {
+      "image_id": "1329a5b1284ddba2a23c61c17dc7d49d0afc6fce6d2c4ccfecc904431966c942",
+      "texture_name": "HotelBarTextures",
+      "number": 7,
+      "reason": "两处小标牌相距远，尚需分区域原生复核"
+    },
+    {
+      "image_id": "18376cdd1de5b3f16dfc2bec00d499d0c4d99780230274e14c54e8a291af7659",
+      "texture_name": "SceneScreenshot13",
+      "number": 8,
+      "reason": "深色墙角产生亮度几何斑，右下仍有邻近残画，需要定向保护"
+    },
+    {
+      "image_id": "259e1f8a4524488e107944cf243c1971b6dc9e4f50d89573dada70807438b5dc",
+      "texture_name": "Invalidated",
+      "number": 13,
+      "reason": "像素高度太低，放大后已失效的细笔画粘连"
+    },
+    {
+      "image_id": "2c37db3d07979d30b4c047895c342ef58e52bf4a03a327e30302099874728245",
+      "texture_name": "TEX_Hannah",
+      "number": 15,
+      "reason": "中段与下方仍可辨亮色的旧笔画轮廓"
+    },
+    {
+      "image_id": "2c98dc2fc55de283ca9388c16a49038257e8ddf2f91b9ac13a1cc58d623814d3",
+      "texture_name": "HousingBlockTextures",
+      "number": 16,
+      "reason": "深色喷绘处仍能辨出 No Future 的笔画"
+    },
+    {
+      "image_id": "379e3b5c00bf961158f38e454c4190390754a8d67e99f2a68ca58b407ae80456",
+      "texture_name": "GARBAGE",
+      "number": 18,
+      "reason": "几处圆桶警示文字太小，整组对照不能判断"
+    },
+    {
+      "image_id": "41e21660e192e9caede568ae3ab6dbb9633c87379ccbc9a567c243435073e525",
+      "texture_name": "TEX_radioset",
+      "number": 21,
+      "reason": "斜向黄色印刷片的 WOW 顶端仍可见"
+    },
+    {
+      "image_id": "4f10f43d35bfc3970d94cac82bec9beeece427dc966d8dc0888ec538e393d36a",
+      "texture_name": "TEX_signs",
+      "number": 27,
+      "reason": "道口牌原边线与文字的擦除区域重合并产生缺口"
+    },
+    {
+      "image_id": "5e1042bdd63c5ec6b06c8e37c41c446da7d9568fa807b267cf6c488475378408",
+      "texture_name": "StudioLogo",
+      "number": 33,
+      "reason": "完整的 End-all Entertainment 字标保留原画"
+    },
+    {
+      "image_id": "6f5c3d6da1eafb919065c15bfc4ed6d98cd079ab9baabf5ff20b1f9cb0a65039",
+      "texture_name": "Image Sequence_021_0000",
+      "number": 36,
+      "reason": "部分对话框内小点仍拼成几行旧字"
+    },
+    {
+      "image_id": "755994d0773efc7a80764e73394d79f7072502c5ec7665860c5aafdce64466e3",
+      "texture_name": "ProteinBar_borders",
+      "number": 38,
+      "reason": "包纸黑字消失，需核对修补条纹与邻近美术"
+    },
+    {
+      "image_id": "8c495fc1333f5798c533f7d8f34eeb4ab64e514a5eb03c6c556c6e1683ee8c84",
+      "texture_name": "Copy of igda-finland_logo_white_text",
+      "number": 45,
+      "reason": "完整的 IGDA Finland 字标保留原画"
+    },
+    {
+      "image_id": "8f6d7f882c9e88c00775bbf59fabacc640d6b5a43827f29d523adc3947586146",
+      "texture_name": "Coin",
+      "number": 46,
+      "reason": "内外圈间仍能辨认部分凸印字"
+    },
+    {
+      "image_id": "982513525daf5a7e7917f63f10561469dc4eaf44f4ae47c910c29f9742453730",
+      "texture_name": "TEX_Hotel_Bar_Props",
+      "number": 49,
+      "reason": "原菜单文字和描线未分离，书的矩形边线扭曲"
+    },
+    {
+      "image_id": "9f37b1cf3dd11d47f60549c7e582ea2cd0a0625322142461f8178995142b12f1",
+      "texture_name": "Default Sprites",
+      "number": 50,
+      "reason": "原图所示为 Unity 品牌标识，译为“统一”是品牌误解"
+    },
+    {
+      "image_id": "a1a6c10fdada91fef607ebf93269635beeb42ffdcf63789520ae41659b2c2c54",
+      "texture_name": "ProteinBar",
+      "number": 52,
+      "reason": "包装黑字移除但出现亮色对角纹，需与整张包装核对"
+    },
+    {
+      "image_id": "a8051504be6d1799d704fa8d66e0f8d10d3d63e7fcf05d9d8fb83f1dcfcc18d1",
+      "texture_name": "HideOutTextures",
+      "number": 54,
+      "reason": "矩形明暗边打断墙面，留有左下的一条青色涂鸦"
+    },
+    {
+      "image_id": "aaa6a82335a2384dc71f2fe4cb8cf6888ffe0cee1f8d05417ca1576c81d20a21",
+      "texture_name": "Splash Screen Unity Logo",
+      "number": 57,
+      "reason": "Made with Unity 为联署品牌标识，保留完整原画"
+    },
+    {
+      "image_id": "ada869ec8669f83a50497a0d75260193dc8400b98102a9185a275d0932384f6f",
+      "texture_name": "PlayerLevel",
+      "number": 59,
+      "reason": "两栏旧字的黑色外沿残留成连片，需放弃这一版清字"
+    },
+    {
+      "image_id": "b2e180d57875cd5480c9369740d7389e21bc8b60c8f5f2f910636a7199c4d11c",
+      "texture_name": "TEX_Goon1",
+      "number": 60,
+      "reason": "纹身中央仍有沿原字出现的浅色点状残痕"
+    },
+    {
+      "image_id": "b468763abcc0ae466f966faed49829e72d3f189b230f3ec6419985283183c49e",
+      "texture_name": "hotelTextures",
+      "number": 61,
+      "reason": "两个酒店牌相距很远，需查看旋转后的门楣和小字"
+    },
+    {
+      "image_id": "c547816da34d0f43e9d0543bc4d8c0936a92bc0b90c24e2d437a1a169ad525da",
+      "texture_name": "SceneScreenshot14",
+      "number": 66,
+      "reason": "擦字掩膜误清1873标记和挂灯亮部"
+    },
+    {
+      "image_id": "dd81f80bd3f4bc6ea8f6a256ddee64e26dabceda31f959426b2b12de251f398e",
+      "texture_name": "lambert1_Base_color 4",
+      "number": 72,
+      "reason": "论文标题多笔画仍有淡灰形，待更窄标题布局"
+    },
+    {
+      "image_id": "f414423a75db0e7dafc87ba6c05b173e3f5378d114d2587cc5093be1bfc0f475",
+      "texture_name": "newsPaper_1001_BaseColor",
+      "number": 76,
+      "reason": "两条栏目下仍沿旧字形成密集浅色点"
+    },
+    {
+      "image_id": "f514d5fb704cadb2c04715efe631756eb54968888aec45a633fba516cfedb598",
+      "texture_name": "Coin_borders",
+      "number": 77,
+      "reason": "内外圆环间仍可辨铭文轮廓"
+    },
+    {
+      "image_id": "f98b008a8d566a4ee46d96fb7054cc6bc1aa5b2634f5ac50603371f36e19aeb6",
+      "texture_name": "MindBodySoul",
+      "number": 78,
+      "reason": "三档色板仍沿旧字留下深色残边"
+    }
+  ]
+}

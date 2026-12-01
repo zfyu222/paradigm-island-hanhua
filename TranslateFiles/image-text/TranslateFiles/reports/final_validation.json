@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "source_sha256": "32cf733e5114b6863e4a3e0447b3ff4fd2ed84ca487e2659145709a3fd84b1ad",
+  "translation_sha256": "25d8d93b2af9698a328b7a3a4264c298d1ce69785faa1a5ec1ee13c954ddfaf6",
+  "records": 152,
+  "semantic_review": "full",
+  "polish": true,
+  "revision": 3
+}

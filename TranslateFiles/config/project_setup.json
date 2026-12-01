@@ -1,0 +1,12 @@
+{
+  "source_language": "英语",
+  "target_language": "简体中文",
+  "style": "按人物语气译成自然的简体中文。佣兵闲谈保留口语、讽刺和粗话的力度，叙述和内心独白保留冷幽默与不安感。任务和界面用简短、明确的操作性表达。方括号内若为可见行动或检定提示，翻译可见词句并保留括号。保留所有引擎标记、变量和富文本属性。",
+  "placeholder_family_overrides": {
+    "square_bracket": "(?i)\\[(?:a|f|auto|nosubtitle|/?em\\d+|pic[ac]?=\\w+|(?:var|autocase)=[^\\]\\r\\n]*|position[ =]\\d+|panel=\\d+|lua\\([^\\]\\r\\n]*\\))\\]",
+    "angle_tag": "</?(?:[A-Za-z][^<>\\r\\n]*|)>"
+  },
+  "exclusions": [
+    {"regex": "\\|", "info": "Pixel Crushers对白换行指令"}
+  ]
+}

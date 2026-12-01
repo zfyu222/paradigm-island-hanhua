@@ -1,0 +1,37 @@
+# 游戏目录（目录联接/junction，指向外部游戏安装目录，不纳入版本控制）
+/Game/
+/Analysis/
+/ImageText/exported/
+/ImageText/textures/
+/ImageText/work/
+/ImageText/calibration.png
+/ImageText/provenance.json
+/ImageText/export-report.json
+/Repack/build/
+/Repack/backups/
+
+# 备份与中间产物
+*.bak
+*.bak0000
+*.tmp
+
+# Python
+__pycache__/
+*.pyc
+
+# 系统/编辑器
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
+# 图片候选、清字工件、运行状态及私有日志
+/ImagePatch/
+
+# 本地发布候选包、参考图与实机证据
+/Dispatch/Candidate/
+/Dispatch/Artwork/steam-header.jpg
+/Dispatch/ScreenShot_*
+/TranslateFiles/reports/in_game_check.json
+/TranslateFiles/image-text/TranslateFiles/reports/in_game_check.json

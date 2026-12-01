@@ -1,0 +1,13 @@
+{
+  "clip": "full_cinematic_08",
+  "source": "sharedassets2.resource",
+  "asset_path_id": 159,
+  "fps": 24,
+  "frame_count": 2168,
+  "cues": [
+    {"row": 1, "start_frame": 652, "end_frame_exclusive": 731},
+    {"row": 2, "start_frame": 1613, "end_frame_exclusive": 1681},
+    {"row": 3, "start_frame": 1694, "end_frame_exclusive": 1779},
+    {"row": 4, "start_frame": 1793, "end_frame_exclusive": 1865}
+  ]
+}
